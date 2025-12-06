@@ -2,7 +2,7 @@
 
 This project is a solution for the well-known "PicPay Backend Challenge". It consists of a simplified payment platform where users can deposit money and make transfers to other users and shopkeepers (merchants).
 
-## 🚀 Learning Journey
+##  Learning Journey
 
 **I am currently learning Java and the Spring Ecosystem.** I built this project to practice and solidify my knowledge in backend development, specifically focusing on:
 * RESTful API design.
@@ -24,7 +24,7 @@ This project was built using the following stack:
 * **Lombok**: To reduce boilerplate code (Getters, Setters, Constructors).
 * **Maven**: For dependency management and build automation.
 
-## ⚙️ How to Run
+##  How to Run
 
 Since this project uses the H2 in-memory database, you don't need to install any external database software.
 
@@ -47,7 +47,7 @@ Since this project uses the H2 in-memory database, you don't need to install any
 3.  **Access the API:**
     The application will start on port `8080`. You can test the endpoints using Postman or Insomnia.
 
-## 📝 Features (Challenge Requirements)
+##  Features (Challenge Requirements)
 
 * **Users**:
     * Common Users: Can send money and receive money.
@@ -59,7 +59,7 @@ Since this project uses the H2 in-memory database, you don't need to install any
 * **Error Handling**:
     * Transactional consistency (atomicity).
 
-## 📂 Project Structure
+##  Project Structure
 
 The project follows a standard Spring Boot layered architecture:
 * `controller`: REST endpoints.
