@@ -12,7 +12,7 @@ This project is a solution for the well-known "PicPay Backend Challenge". It con
 
 Constructive feedback is highly appreciated as I continue to improve my skills!
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 This project was built using the following stack:
 
