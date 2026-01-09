@@ -30,7 +30,7 @@ Since this project uses the H2 in-memory database, you don't need to install any
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR-USERNAME/picpaysimplificado.git](https://github.com/YOUR-USERNAME/picpaysimplificado.git)
+    git clone https://github.com/erickbordin/picpaysimplificado.git
     cd picpaysimplificado
     ```
 
