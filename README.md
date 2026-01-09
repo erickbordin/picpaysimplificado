@@ -1,4 +1,4 @@
-# PicPay Simplificado (Simplified PicPay Challenge)
+# PicPay
 
 This project is a solution for the well-known "PicPay Backend Challenge". It consists of a simplified payment platform where users can deposit money and make transfers to other users and shopkeepers (merchants).
 
